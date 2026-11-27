@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TikTok account review and appeal assistance tool. Check profile links and find official TikTok support options.">
+  <title>TikTok Account Review Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TikTok Review Assistant home">
+      <span class="brand-mark">T</span>
+      <span>Account<span class="brand-accent">Care</span></span>
+    </a>
+    <span class="status-pill"><i></i> Appeal assistant</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="spark">✦</span> TIKTOK ACCOUNT SUPPORT</div>
+      <h1>Get your account<br><span>back on track.</span></h1>
+      <p class="hero-copy">Enter a TikTok username to prepare its public profile link and find the right official support route.</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="tool-title">
+      <div class="card-heading">
+        <div>
+          <div class="step-label">ACCOUNT LOOKUP</div>
+          <h2 id="tool-title">Review an account</h2>
+        </div>
+        <div class="user-icon" aria-hidden="true">＠</div>
+      </div>
+
+      <form id="lookupForm" novalidate>
+        <label for="username">TikTok username</label>
+        <div class="input-wrap">
+          <span aria-hidden="true">@</span>
+          <input id="username" name="username" type="text" placeholder="e.g. yourusername" autocomplete="off" maxlength="24" required>
+        </div>
+        <p class="hint">Enter the username only, without a profile URL.</p>
+        <button class="primary-btn" type="submit">
+          <span>Prepare account review</span><span aria-hidden="true">→</span>
+        </button>
+      </form>
+
+      <div id="result" class="result hidden" aria-live="polite">
+        <div class="result-top">
+          <div class="success-icon">✓</div>
+          <div>
+            <h3>Profile link prepared</h3>
+            <p id="resultMessage">You can open the public profile below.</p>
+          </div>
+        </div>
+        <div class="profile-box">
+          <span id="profileUrl"></span>
+          <button id="copyBtn" type="button" class="copy-btn">Copy</button>
+        </div>
+        <div class="action-grid">
+          <a id="openProfile" class="secondary-btn" target="_blank" rel="noopener noreferrer">Open profile ↗</a>
+          <a class="secondary-btn" href="https://www.tiktok.com/legal/report/feedback" target="_blank" rel="noopener noreferrer">TikTok feedback ↗</a>
+        </div>
+        <div class="notice">
+          <strong>Important:</strong> This page cannot access TikTok’s private account status or remove a freeze. A username alone does not provide that access. Use the official appeal/support options while logged into the affected account.
+        </div>
+      </div>
+
+      <div id="error" class="error hidden" role="alert"></div>
+    </section>
+
+    <section class="steps">
+      <div class="section-title">
+        <span class="step-label">WHAT TO DO NEXT</span>
+        <h2>Official recovery steps</h2>
+      </div>
+      <div class="step-grid">
+        <article class="step-card">
+          <span class="number">01</span>
+          <h3>Check the notice</h3>
+          <p>Open TikTok notifications or Inbox and read the exact restriction message.</p>
+        </article>
+        <article class="step-card">
+          <span class="number">02</span>
+          <h3>Submit an appeal</h3>
+          <p>If TikTok shows an appeal button, use it from the affected account and explain the issue honestly.</p>
+        </article>
+        <article class="step-card">
+          <span class="number">03</span>
+          <h3>Contact support</h3>
+          <p>Use TikTok’s official feedback channel if the in-app appeal option is unavailable.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>Independent assistance interface · Not affiliated with or endorsed by TikTok.</p>
+      <p>Never share your password, verification code, or login session with third-party tools.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
